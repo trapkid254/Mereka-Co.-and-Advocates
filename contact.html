@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Mereka & Co Advocates</title>
+<meta name="description" content="Contact Mereka & Co Advocates in Nairobi and Thika. Call us at +254 20 222 6692 or visit our offices at Ukulima Co-operative House, Haile Selassie Avenue.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230e1a2b' width='100' height='100'/><text x='50' y='55' font-family='serif' font-size='30' fill='%23b08d57' text-anchor='middle'>M&amp;Co</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Contact — Mereka & Co Advocates">
+<meta property="og:description" content="Contact Mereka & Co Advocates in Nairobi and Thika. Call us at +254 20 222 6692.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mereka-co-advocates.com/contact.html">
+<meta property="og:image" content="https://mereka-co-advocates.com/images/nairobi-skyline.jpg">
+<meta property="og:locale" content="en_KE">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact — Mereka & Co Advocates">
+<meta name="twitter:description" content="Contact Mereka & Co Advocates in Nairobi and Thika. Call us at +254 20 222 6692.">
+<meta name="twitter:image" content="https://mereka-co-advocates.com/images/nairobi-skyline.jpg">
+
+<style>
+  :root{
+    --ink:#0e1a2b;
+    --ink-2:#16263d;
+    --ink-3:#1f3350;
+    --gold:#b08d57;
+    --gold-soft:#c9a978;
+    --cream:#f6f2ea;
+    --paper:#fffdf9;
+    --muted:#5b6675;
+    --line:rgba(14,26,43,.12);
+    --line-light:rgba(255,255,255,.16);
+    --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --max:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+  .eyebrow{
+    font-family:var(--sans);
+    font-size:11px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--gold);
+  }
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.01em}
+  .rule{width:56px;height:1px;background:var(--gold);margin:22px 0}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(14,26,43,.0);
+    transition:background .35s ease, box-shadow .35s ease, padding .35s ease;
+    padding:22px 0;
+  }
+  header.solid{
+    background:rgba(14,26,43,.97);
+    box-shadow:0 1px 0 rgba(176,141,87,.35);
+    padding:14px 0;
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .brand{display:flex;align-items:center;gap:14px;color:#fff}
+  .brand-mark{
+    width:42px;height:42px;flex:0 0 42px;
+    border:1px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:19px;color:var(--gold);
+    letter-spacing:.02em;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{font-family:var(--serif);font-size:20px;letter-spacing:.01em;color:#fff}
+  .brand-sub{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.62);margin-top:3px}
+  .nav-links{display:flex;align-items:center;gap:34px}
+  .nav-links a{
+    font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+    color:rgba(255,255,255,.82);font-weight:500;
+    padding:6px 0;position:relative;transition:color .25s;
+  }
+  .nav-links a::after{
+    content:'';position:absolute;left:0;bottom:0;height:1px;width:0;
+    background:var(--gold);transition:width .3s ease;
+  }
+  .nav-links a:hover{color:#fff}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{
+    border:1px solid var(--gold);color:var(--gold)!important;
+    padding:11px 22px!important;font-size:11.5px!important;
+    transition:background .25s,color .25s;
+  }
+  .nav-cta::after{display:none}
+  .nav-cta:hover{background:var(--gold);color:var(--ink)!important}
+  .burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .burger span{display:block;width:24px;height:1.5px;background:#fff;margin:5px 0;transition:.3s}
+
+  /* ---------- PAGE HEADER ---------- */
+  .page-header{
+    position:relative;min-height:50vh;display:flex;align-items:center;
+    background:var(--ink);overflow:hidden;
+  }
+  .page-header-bg{
+    position:absolute;inset:0;
+    background-image:url('images/nairobi-skyline.jpg');
+    background-size:cover;background-position:center 40%;
+    opacity:.42;
+    transform:scale(1.04);
+  }
+  .page-header-veil{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(14,26,43,.86) 0%,rgba(14,26,43,.72) 45%,rgba(14,26,43,.94) 100%);
+  }
+  .page-header-inner{position:relative;z-index:2;padding:100px 0 60px;width:100%}
+  .page-header h1{
+    font-size:clamp(2.5rem,5vw,4rem);
+    color:#fff;font-weight:300;line-height:1.1;
+    letter-spacing:-.02em;margin:20px 0 0;
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:90px 0}
+  .sec-head{max-width:720px;margin-bottom:50px}
+  .sec-head h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-top:16px;color:var(--ink)}
+  .sec-head p{color:var(--muted);margin-top:18px;font-size:16px;font-weight:300}
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--ink);color:#fff}
+  .contact h2{color:#fff}
+  .contact .sec-head p{color:rgba(255,255,255,.68)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+  .c-block{margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+  .c-block:first-of-type{border-top:0;padding-top:0}
+  .c-label{
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;margin-bottom:10px;
+  }
+  .c-value{font-size:15.5px;color:rgba(255,255,255,.9);font-weight:300;line-height:1.75}
+  .c-value a{transition:color .2s}
+  .c-value a:hover{color:var(--gold-soft)}
+  .c-phones{display:flex;flex-wrap:wrap;gap:8px 22px}
+  .hours-table{width:100%;border-collapse:collapse;margin-top:6px;max-width:340px}
+  .hours-table td{
+    padding:7px 0;font-size:14px;color:rgba(255,255,255,.82);
+    font-weight:300;border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .hours-table td:last-child{text-align:right;color:rgba(255,255,255,.6)}
+  .hours-table tr.closed td:last-child{color:rgba(255,255,255,.38)}
+  .map-frame{
+    border:1px solid rgba(176,141,87,.35);height:100%;min-height:520px;
+    position:relative;background:var(--ink-2);
+  }
+  .map-frame iframe{width:100%;height:100%;min-height:520px;border:0;display:block;filter:grayscale(.25) contrast(1.05)}
+  .map-caption{
+    position:absolute;left:0;bottom:0;right:0;background:rgba(14,26,43,.94);
+    padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;
+    border-top:1px solid rgba(176,141,87,.3);
+  }
+  .map-caption span{font-size:12.5px;color:rgba(255,255,255,.75);font-weight:300}
+  .map-caption a{
+    font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;white-space:nowrap;
+  }
+  .map-caption a:hover{color:var(--gold-soft)}
+
+  /* ---------- FORM ---------- */
+  .form-section{background:var(--paper)}
+  .form-box{
+    max-width:560px;margin:0 auto;
+    background:var(--cream);padding:40px;border:1px solid var(--line);
+  }
+  .form-group{margin-bottom:24px}
+  .form-group label{
+    display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--ink-2);font-weight:600;margin-bottom:8px;
+  }
+  .form-group input,
+  .form-group textarea,
+  .form-group select{
+    width:100%;padding:12px 16px;font-family:var(--sans);font-size:15px;
+    border:1px solid var(--line);background:var(--paper);color:var(--ink);
+    transition:border-color .25s;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus{
+    outline:none;border-color:var(--gold);
+  }
+  .form-group textarea{min-height:120px;resize:vertical}
+  .btn-submit{
+    display:inline-block;padding:14px 32px;font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;font-weight:600;background:var(--gold);color:var(--ink);
+    border:none;cursor:pointer;transition:background .25s;
+  }
+  .btn-submit:hover{background:var(--gold-soft)}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:#0a1421;color:rgba(255,255,255,.55);padding:56px 0 34px;font-size:13px}
+  .foot-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-brand{max-width:340px}
+  .foot-brand .brand-name{font-size:19px;margin-bottom:10px}
+  .foot-brand p{font-size:13px;line-height:1.7;font-weight:300;color:rgba(255,255,255,.5)}
+  .foot-cols{display:flex;gap:70px;flex-wrap:wrap}
+  .foot-col h5{
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;font-weight:600;font-family:var(--sans);
+  }
+  .foot-col a,.foot-col p{display:block;font-size:13px;color:rgba(255,255,255,.55);margin-bottom:8px;font-weight:300}
+  .foot-col a:hover{color:var(--gold-soft)}
+  .foot-bottom{
+    display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+    padding-top:26px;font-size:11.5px;color:rgba(255,255,255,.35);
+  }
+  .disclaimer{
+    margin-top:22px;font-size:11px;line-height:1.7;color:rgba(255,255,255,.3);
+    max-width:820px;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:980px){
+    .contact-grid{grid-template-columns:1fr;gap:50px}
+    .map-frame,.map-frame iframe{min-height:400px}
+  }
+  @media(max-width:760px){
+    .wrap{padding:0 22px}
+    section{padding:60px 0}
+    .nav-links{
+      position:fixed;top:0;right:0;height:100vh;width:min(78vw,320px);
+      background:var(--ink);flex-direction:column;justify-content:center;
+      gap:20px;transform:translateX(100%);transition:transform .38s ease;
+      padding:40px;border-left:1px solid rgba(176,141,87,.3);
+    }
+    .nav-links.open{transform:translateX(0)}
+    .nav-links a{font-size:14px}
+    .burger{display:block;z-index:120}
+    .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+    .burger.open span:nth-child(2){opacity:0}
+    .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+    .page-header h1{font-size:clamp(2rem,8vw,3rem)}
+    .form-box{padding:30px}
+    .map-caption{flex-direction:column;align-items:flex-start;gap:8px}
+    .foot-cols{gap:40px}
+  }
+  @media(max-width:480px){
+    .wrap{padding:0 18px}
+    section{padding:50px 0}
+    .nav-links{gap:16px;padding:30px}
+    .nav-links a{font-size:13px}
+    .foot-cols{flex-direction:column;gap:24px}
+    .foot-col{margin-bottom:16px}
+    .foot-bottom{flex-direction:column;gap:12px}
+    .form-box{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">M&amp;Co</span>
+      <span class="brand-text">
+        <span class="brand-name">Mereka &amp; Co Advocates</span>
+        <span class="brand-sub">Advocates &amp; Legal Services</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">The Firm</a>
+      <a href="practice.html">Practice Areas</a>
+      <a href="approach.html">Approach</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-veil"></div>
+  <div class="page-header-inner">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1>Speak to counsel.</h1>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Contact Information</span>
+        <h2>Get in touch.</h2>
+        <p style="color:rgba(255,255,255,.68);font-size:16px;font-weight:300;margin-top:20px;max-width:440px;">
+          Enquiries are handled by telephone during office hours. Call the main line and ask
+          for the practice area you need — you will be directed to the advocate handling it.
+        </p>
+
+        <div class="c-block">
+          <div class="c-label">Nairobi Office</div>
+          <div class="c-value">
+            Ukulima Co-operative House, 7th Floor<br>
+            Haile Selassie Avenue, Nairobi, Kenya<br>
+            P.O. Box 41620 – 00100, Nairobi
+          </div>
+        </div>
+
+        <div class="c-block">
+          <div class="c-label">Telephone</div>
+          <div class="c-value c-phones">
+            <a href="tel:+254202226692">+254 20 222 6692</a>
+            <a href="tel:+254202228315">+254 20 222 8315</a>
+            <a href="tel:+254202228316">+254 20 222 8316</a>
+            <a href="tel:+254721393752">+254 721 393 752</a>
+          </div>
+        </div>
+
+        <div class="c-block">
+          <div class="c-label">Thika Office</div>
+          <div class="c-value">
+            Thika Arcade, Kenyatta Highway, Thika<br>
+            <a href="tel:+254202154700">+254 20 215 4700</a>
+          </div>
+        </div>
+
+        <div class="c-block">
+          <div class="c-label">Office Hours</div>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>8:15 am – 5:15 pm</td></tr>
+            <tr class="closed"><td>Saturday</td><td>Closed</td></tr>
+            <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+            <tr class="closed"><td>Public Holidays</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <div class="map-frame">
+          <iframe
+            title="Map showing Mereka &amp; Co Advocates, Ukulima Co-operative House, Haile Selassie Avenue, Nairobi"
+            src="https://maps.google.com/maps?q=Ukulima%20Co-operative%20House%2C%20Haile%20Selassie%20Avenue%2C%20Nairobi%2C%20Kenya&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          <div class="map-caption">
+            <span>Ukulima Co-operative House, 7th Floor — Haile Selassie Avenue</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Ukulima+Co-operative+House+Haile+Selassie+Avenue+Nairobi" target="_blank" rel="noopener">Get Directions →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin:0 auto 50px;">
+      <span class="eyebrow">Send a Message</span>
+      <h2>Request a consultation.</h2>
+      <p>Fill out the form below and we will get back to you during office hours.</p>
+    </div>
+    <div class="form-box">
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="practice">Practice Area</label>
+          <select id="practice" name="practice">
+            <option value="">Select a practice area</option>
+            <option value="contract">Contract Law</option>
+            <option value="corporate">Corporate Law</option>
+            <option value="estate">Estate Law</option>
+            <option value="employment">Employment Law</option>
+            <option value="litigation">Litigation & Dispute Resolution</option>
+            <option value="advisory">Advisory & Retainer</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand-name">Mereka &amp; Co Advocates</div>
+        <p>Advocates and legal services in Kenya. Contract, corporate, estate and employment law, and litigation.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>Practice</h5>
+          <a href="practice.html">Contract Law</a>
+          <a href="practice.html">Corporate Law</a>
+          <a href="practice.html">Estate Law</a>
+          <a href="practice.html">Employment Law</a>
+          <a href="practice.html">Litigation</a>
+        </div>
+        <div class="foot-col">
+          <h5>Nairobi</h5>
+          <p>Ukulima Co-operative House<br>7th Floor, Haile Selassie Ave</p>
+          <a href="tel:+254202226692">+254 20 222 6692</a>
+          <a href="tel:+254721393752">+254 721 393 752</a>
+        </div>
+        <div class="foot-col">
+          <h5>Thika</h5>
+          <p>Thika Arcade<br>Kenyatta Highway</p>
+          <a href="tel:+254202154700">+254 20 215 4700</a>
+        </div>
+        <div class="foot-col">
+          <h5>Legal</h5>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year">2026</span> Mereka &amp; Co Advocates. All rights reserved.</span>
+      <span>Nairobi &amp; Thika, Kenya</span>
+      <div style="display:flex;gap:16px;margin-top:8px;">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" style="color:var(--gold-soft);">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" style="color:var(--gold-soft);">Twitter</a>
+      </div>
+    </div>
+    <p class="disclaimer">
+      The information on this website is general in nature and does not constitute legal advice,
+      nor does it create an advocate–client relationship. An advocate–client relationship is
+      established only on written confirmation of instructions. Please do not send confidential
+      information before that relationship is confirmed.
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var header = document.getElementById('siteHeader');
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+
+  function onScroll() {
+    if (window.scrollY > 60) {
+      header.classList.add('solid');
+    } else {
+      header.classList.remove('solid');
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  burger.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  navLinks.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  var yearEl = document.getElementById('year');
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+})();
+</script>
+
+</body>
+</html>
